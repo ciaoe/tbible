@@ -17,12 +17,12 @@ A lightweight command-line tool for reading Bible verses directly in your termin
     │                    TERMINAL BIBLE                       │
     ╰─────────────────────────────────────────────────────────╯
 
-    ❝ JOHN 3 16                                            NKJV
+    ❝ ROMANS 8 28                                          NKJV
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-      1: For God so loved the world, that he gave his one
-         and only Son, that whoever believes in him
-         should not perish, but have eternal life.
+      1: We know that all things work together for good
+         for those who love God, to those who are called
+         according to his purpose.
 
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 <!-- DAILY_VERSE_END -->
